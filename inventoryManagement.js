@@ -10,3 +10,28 @@ module.exports = {
   removeLastProduct: typeof removeLastProduct !== 'undefined' ? removeLastProduct : undefined,
   products
 };
+
+
+
+
+products =["Laptop",
+"Phone",
+"Headphones",
+"Monitor",]
+
+function logFirstProduct() {
+  console.log(products[0]);
+}
+
+function addProduct(product) {
+  products.push(product);
+}console.log(products("abu"));
+
+function updateProductname(index,newname) {
+  products[index] = newname;
+}
+console.log(products(1,"samsung"));
+
+function removeLastProduct()
+  {products.pop();
+}
